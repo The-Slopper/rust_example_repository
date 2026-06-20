@@ -1,0 +1,13 @@
+[package]
+name = "rust_example_repository"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Componente de backend da plataforma com API, persistencia e regras de negocio."
+authors = ["Engineering Team <engineering@example.com>"]
+license = "MIT"
+repository = "https://git.example.com/rust-example-repository"
+keywords = ["reference", "example"]
+readme = "README.md"
+
+[dependencies]
